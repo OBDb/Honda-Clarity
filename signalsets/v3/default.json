@@ -82,7 +82,19 @@
     {"id": "CLARITY_CEL_V_A69", "path": "Battery.Cells", "fmt": {"bix": 1304, "len": 16, "max": 5000, "div": 5, "unit": "millivolts" }, "name": "Individual cell voltage A69"},
     {"id": "CLARITY_CEL_V_A70", "path": "Battery.Cells", "fmt": {"bix": 1320, "len": 16, "max": 5000, "div": 5, "unit": "millivolts" }, "name": "Individual cell voltage A70"},
     {"id": "CLARITY_CEL_V_A71", "path": "Battery.Cells", "fmt": {"bix": 1336, "len": 16, "max": 5000, "div": 5, "unit": "millivolts" }, "name": "Individual cell voltage A71"},
-    {"id": "CLARITY_CEL_V_A72", "path": "Battery.Cells", "fmt": {"bix": 1352, "len": 16, "max": 5000, "div": 5, "unit": "millivolts" }, "name": "Individual cell voltage A72"}
+    {"id": "CLARITY_CEL_V_A72", "path": "Battery.Cells", "fmt": {"bix": 1352, "len": 16, "max": 5000, "div": 5, "unit": "millivolts" }, "name": "Individual cell voltage A72"},
+    {"id": "CLARITY_CEL_V_A73", "path": "Battery.Cells", "fmt": {"bix": 1368, "len": 16, "max": 5000, "div": 5, "unit": "millivolts" }, "name": "Individual cell voltage A73"},
+    {"id": "CLARITY_CEL_V_A74", "path": "Battery.Cells", "fmt": {"bix": 1384, "len": 16, "max": 5000, "div": 5, "unit": "millivolts" }, "name": "Individual cell voltage A74"},
+    {"id": "CLARITY_CEL_V_A75", "path": "Battery.Cells", "fmt": {"bix": 1400, "len": 16, "max": 5000, "div": 5, "unit": "millivolts" }, "name": "Individual cell voltage A75"},
+    {"id": "CLARITY_CEL_V_A76", "path": "Battery.Cells", "fmt": {"bix": 1416, "len": 16, "max": 5000, "div": 5, "unit": "millivolts" }, "name": "Individual cell voltage A76"},
+    {"id": "CLARITY_CEL_V_A77", "path": "Battery.Cells", "fmt": {"bix": 1432, "len": 16, "max": 5000, "div": 5, "unit": "millivolts" }, "name": "Individual cell voltage A77"},
+    {"id": "CLARITY_CEL_V_A78", "path": "Battery.Cells", "fmt": {"bix": 1448, "len": 16, "max": 5000, "div": 5, "unit": "millivolts" }, "name": "Individual cell voltage A78"},
+    {"id": "CLARITY_CEL_V_A79", "path": "Battery.Cells", "fmt": {"bix": 1464, "len": 16, "max": 5000, "div": 5, "unit": "millivolts" }, "name": "Individual cell voltage A79"},
+    {"id": "CLARITY_CEL_V_A80", "path": "Battery.Cells", "fmt": {"bix": 1480, "len": 16, "max": 5000, "div": 5, "unit": "millivolts" }, "name": "Individual cell voltage A80"},
+    {"id": "CLARITY_CEL_V_A81", "path": "Battery.Cells", "fmt": {"bix": 1496, "len": 16, "max": 5000, "div": 5, "unit": "millivolts" }, "name": "Individual cell voltage A81"},
+    {"id": "CLARITY_CEL_V_A82", "path": "Battery.Cells", "fmt": {"bix": 1512, "len": 16, "max": 5000, "div": 5, "unit": "millivolts" }, "name": "Individual cell voltage A82"},
+    {"id": "CLARITY_CEL_V_A83", "path": "Battery.Cells", "fmt": {"bix": 1528, "len": 16, "max": 5000, "div": 5, "unit": "millivolts" }, "name": "Individual cell voltage A83"},
+    {"id": "CLARITY_CEL_V_A84", "path": "Battery.Cells", "fmt": {"bix": 1544, "len": 16, "max": 5000, "div": 5, "unit": "millivolts" }, "name": "Individual cell voltage A84"}
   ]},
 { "hdr": "DA01", "rax": "01", "cmd": {"22": "202A"}, "freq": 1, "dbgfilter": { "to": 2017, "from": 2019 },
   "signals": [
@@ -97,12 +109,13 @@
   ]},
 { "hdr": "DA01", "rax": "01", "cmd": {"22": "202C"}, "freq": 5, "dbgfilter": { "to": 2017, "from": 2019 },
   "signals": [
-    {"id": "CLARITY_HVB_MOD_1A_T", "path": "Battery", "fmt": {"bix": 472,  "len": 16, "max": 215, "min": -40, "div": 10, "sign": true, "unit": "celsius" }, "name": "High voltage battery module 1A temperature"},
-    {"id": "CLARITY_HVB_MOD_3A_T", "path": "Battery", "fmt": {"bix": 504,  "len": 16, "max": 215, "min": -40, "div": 10, "sign": true, "unit": "celsius" }, "name": "High voltage battery module 3A temperature"},
-    {"id": "CLARITY_ECT_1",        "path": "Engine",  "fmt": {"bix": 1608, "len": 16, "max": 215, "min": -40, "div": 10, "sign": true, "unit": "celsius" }, "name": "Engine coolant temperature sensor 1",        "suggestedMetric": "engineCoolantTemperature"},
-    {"id": "CLARITY_ECT_2",        "path": "Engine",  "fmt": {"bix": 1624, "len": 16, "max": 215, "min": -40, "div": 10, "sign": true, "unit": "celsius" }, "name": "Engine coolant temperature sensor 2",        "suggestedMetric": "engineCoolantTemperature"},
-    {"id": "CLARITY_ECT_3",        "path": "Engine",  "fmt": {"bix": 1640, "len": 16, "max": 215, "min": -40, "div": 10, "sign": true, "unit": "celsius" }, "name": "Engine coolant temperature sensor 3",        "suggestedMetric": "engineCoolantTemperature"},
-    {"id": "CLARITY_ECT_4",        "path": "Engine",  "fmt": {"bix": 1656, "len": 16, "max": 215, "min": -40, "div": 10, "sign": true, "unit": "celsius" }, "name": "Engine coolant temperature sensor 4",        "suggestedMetric": "engineCoolantTemperature"}
+    {"id": "CLARITY_HVB_MOD_1A_T",      "path": "Battery", "fmt": {"bix": 472,  "len": 16, "max": 215, "min": -40, "div": 10, "sign": true, "unit": "celsius" }, "name": "High voltage battery module 1A temperature"},
+    {"id": "CLARITY_HVB_MOD_2A_T_DA01", "path": "Battery", "fmt": {"bix": 488,  "len": 16, "max": 215, "min": -40, "div": 10, "sign": true, "unit": "celsius" }, "name": "High voltage battery module 2A temperature, DA01"},
+    {"id": "CLARITY_HVB_MOD_3A_T",      "path": "Battery", "fmt": {"bix": 504,  "len": 16, "max": 215, "min": -40, "div": 10, "sign": true, "unit": "celsius" }, "name": "High voltage battery module 3A temperature"},
+    {"id": "CLARITY_ECT_1",             "path": "Engine",  "fmt": {"bix": 1608, "len": 16, "max": 215, "min": -40, "div": 10, "sign": true, "unit": "celsius" }, "name": "Engine coolant temperature sensor 1",              "suggestedMetric": "engineCoolantTemperature"},
+    {"id": "CLARITY_ECT_2",             "path": "Engine",  "fmt": {"bix": 1624, "len": 16, "max": 215, "min": -40, "div": 10, "sign": true, "unit": "celsius" }, "name": "Engine coolant temperature sensor 2",              "suggestedMetric": "engineCoolantTemperature"},
+    {"id": "CLARITY_ECT_3",             "path": "Engine",  "fmt": {"bix": 1640, "len": 16, "max": 215, "min": -40, "div": 10, "sign": true, "unit": "celsius" }, "name": "Engine coolant temperature sensor 3",              "suggestedMetric": "engineCoolantTemperature"},
+    {"id": "CLARITY_ECT_4",             "path": "Engine",  "fmt": {"bix": 1656, "len": 16, "max": 215, "min": -40, "div": 10, "sign": true, "unit": "celsius" }, "name": "Engine coolant temperature sensor 4",              "suggestedMetric": "engineCoolantTemperature"}
   ]},
 { "hdr": "DA0E", "rax": "0E", "cmd": {"22": "2240"}, "freq": 30, "dbgfilter": { "to": 2017, "from": 2019 },
   "signals": [
